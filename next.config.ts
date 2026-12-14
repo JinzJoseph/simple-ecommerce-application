@@ -1,8 +1,12 @@
 
 import type { NextConfig } from "next";
 
+const isProduction = process.env.NODE_ENV === "production";
+
 const nextConfig: NextConfig = {
   output: "export",
+  basePath: isProduction ? "/simple-ecommerce-application" : "",
+  trailingSlash: true,
   images: {
     unoptimized: true,
   },
