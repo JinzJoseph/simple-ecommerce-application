@@ -1,0 +1,27 @@
+{
+  "name": "littleoak-storefront",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A no-login toy shop built with Next.js. The store catalogue, cart, and checkout are client-side; checkout opens a prefilled WhatsApp message for the shop to confirm. No card details are collected and there is no server-side order processing.",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^15.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "typescript": "^5.7.3"
+  }
+}
